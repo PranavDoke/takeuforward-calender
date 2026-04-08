@@ -1,0 +1,20 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Climber on mountain">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9d5e4" />
+      <stop offset="100%" stop-color="#edf1f6" />
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5a6574" />
+      <stop offset="100%" stop-color="#2b3340" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sky)" />
+  <path d="M0 520L310 390L530 420L780 360L1200 250V700H0V520Z" fill="url(#rock)" />
+  <circle cx="660" cy="350" r="14" fill="#ff8a00" />
+  <path d="M660 364L650 406L675 406L660 364Z" fill="#f05a28" />
+  <path d="M675 382L710 348" stroke="#f05a28" stroke-width="8" stroke-linecap="round" />
+  <path d="M646 390L615 420" stroke="#f05a28" stroke-width="8" stroke-linecap="round" />
+  <path d="M655 404L632 444" stroke="#203040" stroke-width="10" stroke-linecap="round" />
+  <path d="M668 404L690 444" stroke="#203040" stroke-width="10" stroke-linecap="round" />
+</svg>

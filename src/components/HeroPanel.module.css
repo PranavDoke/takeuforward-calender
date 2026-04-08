@@ -1,0 +1,84 @@
+.heroPanel {
+  position: relative;
+  border-bottom: 1px solid var(--line);
+  overflow: visible;
+}
+
+.spiral {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  translate: -50% 0;
+  width: 55%;
+  height: 14px;
+  background: repeating-radial-gradient(circle at 8px 7px, #667085 0 2px, transparent 2px 14px);
+  z-index: 2;
+}
+
+.heroImage {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.heroPanel::before,
+.heroPanel::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 42%;
+  height: 95px;
+  background: var(--blue);
+}
+
+.heroPanel::before {
+  left: 0;
+  clip-path: polygon(0 100%, 100% 42%, 100% 100%);
+}
+
+.heroPanel::after {
+  right: 0;
+  clip-path: polygon(0 42%, 100% 100%, 0 100%);
+}
+
+.heroRibbon {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1rem;
+  text-align: right;
+  color: white;
+  z-index: 1;
+}
+
+.heroYear {
+  display: block;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.heroMonth {
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 900px) {
+  .heroImage {
+    height: 220px;
+  }
+}
+
+@media (max-width: 540px) {
+  .heroRibbon {
+    right: 0.8rem;
+    bottom: 0.7rem;
+  }
+
+  .heroYear {
+    font-size: 0.85rem;
+  }
+
+  .heroMonth {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,87 @@
+.notesPanel {
+  border-right: 1px solid var(--line);
+  padding-right: 1rem;
+}
+
+.notesPanel h3,
+.notesPanel h4 {
+  margin: 0.5rem 0;
+}
+
+.notesPanel h3 {
+  font-size: 1rem;
+}
+
+.notesPanel h4 {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.noteInput {
+  width: 100%;
+  resize: vertical;
+  min-height: 130px;
+  border: none;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 0.35rem 0;
+  background: transparent;
+  font: inherit;
+  line-height: 2rem;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(2rem - 1px),
+    rgba(143, 151, 163, 0.28) calc(2rem - 1px),
+    rgba(143, 151, 163, 0.28) 2rem
+  );
+  background-position: 0 0.35rem;
+  background-size: 100% 2rem;
+}
+
+.small {
+  min-height: 90px;
+}
+
+.rangeSummary {
+  margin: 0.2rem 0 0.45rem;
+  font-size: 0.86rem;
+  color: var(--blue-deep);
+}
+
+.counter {
+  margin: 0.2rem 0 0.45rem;
+  font-size: 0.76rem;
+  color: var(--muted);
+  text-align: right;
+}
+
+.clearBtn {
+  margin-top: 0.75rem;
+  border: 1px solid var(--blue);
+  color: var(--blue-deep);
+  background: transparent;
+  border-radius: 999px;
+  padding: 0.38rem 0.75rem;
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.clearBtn:hover {
+  background: #e6f4fd;
+}
+
+.clearBtn:focus-visible,
+.noteInput:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .notesPanel {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+    padding-right: 0;
+    padding-bottom: 0.85rem;
+  }
+}

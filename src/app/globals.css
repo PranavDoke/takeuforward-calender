@@ -1,0 +1,79 @@
+:root {
+  --paper: #f8f8f9;
+  --paper-dark: #ececf0;
+  --ink: #1a2029;
+  --muted: #8f97a3;
+  --line: #dadde3;
+  --blue: #1995db;
+  --blue-deep: #0f6ea5;
+  --accent: #f05a28;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", "Avenir Next", Tahoma, sans-serif;
+  background: radial-gradient(circle at 10% 0%, #f0f3f7 0%, #e5e9f0 40%, #dee3ec 100%);
+  color: var(--ink);
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  display: grid;
+  place-items: center;
+}
+
+.calendar-sheet {
+  width: min(960px, 100%);
+  background: var(--paper);
+  border: 1px solid #d4d8e0;
+  box-shadow: 0 34px 60px rgba(15, 25, 42, 0.2);
+  position: relative;
+  animation: dropIn 600ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.calendar-body {
+  display: grid;
+  grid-template-columns: minmax(230px, 290px) 1fr;
+  gap: 1.25rem;
+  padding: 1rem;
+}
+
+@media (max-width: 900px) {
+  .calendar-body {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .page-shell {
+    padding: 1rem 0.6rem;
+  }
+
+  .calendar-body {
+    padding: 0.8rem;
+  }
+}
+
+@keyframes dropIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.99);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

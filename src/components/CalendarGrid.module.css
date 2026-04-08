@@ -1,0 +1,121 @@
+.gridPanel {
+  min-width: 0;
+}
+
+.monthHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.monthHeader h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+}
+
+.monthHeader button {
+  border: none;
+  background: #edf0f6;
+  height: 32px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #203040;
+  padding: 0 0.6rem;
+}
+
+.monthActions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.todayBtn {
+  font-size: 0.78rem;
+}
+
+.weekdayRow,
+.daysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.weekdayRow {
+  margin-bottom: 0.3rem;
+}
+
+.weekdayRow span {
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.dayCell {
+  border: none;
+  background: transparent;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  position: relative;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.dayCell:hover {
+  transform: translateY(-1px);
+  background: #edf0f6;
+}
+
+.dayCell:focus-visible,
+.monthHeader button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.current {
+  color: var(--ink);
+}
+
+.muted {
+  color: #c0c5ce;
+}
+
+.between {
+  background: #d8eefd;
+}
+
+.start,
+.end {
+  background: linear-gradient(180deg, var(--blue), var(--blue-deep));
+  color: white;
+}
+
+.holiday.current::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  position: absolute;
+  right: 9px;
+  top: 8px;
+}
+
+.today {
+  box-shadow: inset 0 0 0 2px #2f3f59;
+}
+
+@media (max-width: 540px) {
+  .dayCell {
+    border-radius: 8px;
+    font-size: 0.9rem;
+  }
+
+  .monthHeader h2 {
+    font-size: 1rem;
+  }
+}
